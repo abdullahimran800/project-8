@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>Flappy Bird — ByAbdullah</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">F</div>
+        <h1>Flappy Bird Clone</h1>
+      </div>
+      <div class="controls">
+        <button class="btn" onclick="startGame()">Start</button>
+      </div>
+    </header>
+
+    <div class="card">
+      <div class="stage">
+        <canvas id="gameCanvas"></canvas>
+        <div class="overlay" id="overlay">
+          <div class="panel">
+            <div class="title" id="overlayTitle">Flappy Bird</div>
+            <p class="subtitle" id="overlaySubtitle">
+              Tap screen (mobile) or press <span class="kbd">Space</span> (desktop) to jump!
+            </p>
+            <button class="btn" onclick="startGame()">Restart</button>
+          </div>
+        </div>
+        <div class="hud">
+          <div class="pill">Score: <span id="score">0</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
